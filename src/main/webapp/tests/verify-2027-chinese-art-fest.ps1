@@ -25,13 +25,31 @@ $requiredPageText = @(
     'syrg4cclub@gmail.com',
     '2027ChineseArtFest/festival-poster.png',
     '2027ChineseArtFest/three-sheep-theme.png',
-    '2027ChineseArtFest/qu-yongzhong-preview.png'
+    '2027ChineseArtFest/qu-yongzhong-preview.png',
+    '从读书人到讲书人｜与枫落白衣一起，寻找历史的密钥',
+    'href="2026HistoryKey_zh.jsp"',
+    'src="2026HistoryKey/history-key-poster.png"',
+    '2026年11月22日（星期日）',
+    '晚上6:00—8:30',
+    '<tr><td>2026.11.22</td><td>文学、历史与公共对话拓展艺术节的文化表达</td><td>76 Larkin Drive</td></tr>'
 )
 
 foreach ($text in $requiredPageText) {
     if (-not $page.Contains($text)) {
         throw "Page is missing required content: $text"
     }
+}
+
+if ($page.Contains('<tr><td>2026.11.22</td><td>传统剪纸艺术</td>')) {
+    throw 'The November 22 schedule still lists the old paper-cutting workshop.'
+}
+
+$quSectionIndex = $page.IndexOf('文化序幕｜曲永仲老师书法作品展与公益拍卖')
+$historySectionIndex = $page.IndexOf('从读书人到讲书人｜与枫落白衣一起，寻找历史的密钥')
+$workshopSectionIndex = $page.IndexOf('八大艺术工作坊｜在体验中发现艺术')
+if ($quSectionIndex -lt 0 -or $historySectionIndex -lt 0 -or $workshopSectionIndex -lt 0 -or
+    $quSectionIndex -gt $historySectionIndex -or $historySectionIndex -gt $workshopSectionIndex) {
+    throw 'History Key section must appear after the Qu Yongzhong section and before the workshop section.'
 }
 
 if ($page -notmatch '(?s)\.festival-hero \.carousel-caption\s*\{.*?top:\s*50%;.*?bottom:\s*auto;.*?transform:\s*translateY\(-50%\);') {
@@ -72,9 +90,9 @@ if (-not $index.Contains('2026年10月1日—2027年2月28日')) {
 }
 
 $festivalIndex = $index.IndexOf('2027渥太华中华文化艺术节')
-$quAuctionIndex = $index.IndexOf('曲永仲老师重阳书法作品展')
-if ($festivalIndex -lt 0 -or $festivalIndex -gt $quAuctionIndex) {
-    throw 'The 2027 festival must appear before the Qu Yongzhong activity on the homepage'
+$historyKeyIndex = $index.IndexOf('从读书人到讲书人｜与枫落白衣一起，寻找历史的密钥')
+if ($festivalIndex -lt 0 -or $historyKeyIndex -lt 0 -or $festivalIndex -gt $historyKeyIndex) {
+    throw 'The 2027 festival must appear before the History Key activity on the homepage'
 }
 
 Write-Output '2027 Chinese Art Festival page and links verified.'

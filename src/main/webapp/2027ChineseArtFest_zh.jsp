@@ -411,6 +411,31 @@
             </section>
 
             <section class="festival-section">
+                <span class="festival-kicker">从阅读走向表达 · 在历史中寻找创作的钥匙</span>
+                <h2 class="festival-section-title">从读书人到讲书人｜与枫落白衣一起，寻找历史的密钥</h2>
+                <div class="row">
+                    <div class="col-md-5 col-sm-5 col-xs-12">
+                        <a href="2026HistoryKey_zh.jsp">
+                            <img class="festival-poster" src="2026HistoryKey/history-key-poster.png" alt="从读书人到讲书人——历史的密钥活动海报">
+                        </a>
+                    </div>
+                    <div class="col-md-7 col-sm-7 col-xs-12">
+                        <div class="event-callout">
+                            <h3><i class="far fa-calendar-alt"></i> 2026年11月22日（星期日）｜晚上6:00—8:30</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> 76 Larkin Drive, Ottawa, ON</p>
+                        </div>
+                        <p style="margin-top: 22px;">枫华闻道“三人行，必有我师”文化分享系列邀请历史研究者、历史主播枫落白衣，与读者面对面聊聊历史阅读、研究与创作。</p>
+                        <p>活动以“从读书人到讲书人——《中国史话》创作感悟与读者对谈”为主题，分享如何从浩繁史料中寻找线索，如何将长期阅读与思考转化为具有个人声音的作品，并探讨AI时代创作者的积累、判断与表达。</p>
+                        <p>现场还将安排读者对谈与资源共享，欢迎对中国历史、传统文化与文学创作感兴趣的朋友，带着自己的选题、书稿或阅读问题前来交流。</p>
+                        <p class="note">本活动是2027渥太华中华文化艺术节系列文化活动之一，以文学、历史与公共对话拓展艺术节的文化表达。</p>
+                        <p style="margin-top: 22px;">
+                            <a class="btn btn-orange btn-lg" href="2026HistoryKey_zh.jsp">查看活动详情</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="festival-section">
                 <span class="festival-kicker">艺术家引领 · 亲手创作 · 自由表达</span>
                 <h2 class="festival-section-title">八大艺术工作坊｜在体验中发现艺术</h2>
                 <p>每场工作坊将结合艺术示范、技法介绍与实践创作，让参与者在欣赏艺术的同时，亲身体验不同艺术形式的表现方法，并发展自己的原创作品。</p>
@@ -435,7 +460,7 @@
                         <thead><tr><th>日期</th><th>工作坊</th><th>拟定地点</th></tr></thead>
                         <tbody>
                         <tr><td>2026.11.08</td><td>中国绘画与视觉艺术</td><td>76 Larkin Drive</td></tr>
-                        <tr><td>2026.11.22</td><td>传统剪纸艺术</td><td>待定</td></tr>
+                        <tr><td>2026.11.22</td><td>文学、历史与公共对话拓展艺术节的文化表达</td><td>76 Larkin Drive</td></tr>
                         <tr><td>2026.12.06</td><td>数字艺术与AI辅助创作</td><td>76 Larkin Drive</td></tr>
                         <tr><td>2026.12.12</td><td>诗歌与创意写作</td><td>待定</td></tr>
                         <tr><td>2026.12.20</td><td>传统手工艺与创意设计</td><td>76 Larkin Drive</td></tr>

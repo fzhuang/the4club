@@ -315,6 +315,31 @@
             </section>
 
             <section class="festival-section">
+                <span class="festival-kicker">From Reading to Expression · Finding a Creative Key in History</span>
+                <h2 class="festival-section-title">From Reader to Storyteller | Finding the Key to History with Fengluo Baiyi</h2>
+                <div class="row">
+                    <div class="col-md-5">
+                        <a href="2026HistoryKey.jsp">
+                            <img class="festival-poster" src="2026HistoryKey/history-key-poster.png" alt="From Reader to Storyteller: The Key to History event poster">
+                        </a>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="event-callout">
+                            <p><i class="far fa-calendar-alt"></i><strong>Sunday, November 22, 2026 · 6:00 PM–8:30 PM</strong></p>
+                            <p><i class="fas fa-map-marker-alt"></i>76 Larkin Drive, Ottawa, ON</p>
+                        </div>
+                        <p style="margin-top: 22px;">The Fenghua Wendao cultural series welcomes historian and history presenter Fengluo Baiyi for an in-person conversation about historical reading, research, writing, and storytelling.</p>
+                        <p>Centered on the creation of <em>Stories of Chinese History</em>, the event explores how to find meaningful threads in a vast body of sources, turn years of reading into a work with an independent voice, and understand the value of a creator's knowledge, judgment, and expression in the age of AI.</p>
+                        <p>The program also includes a reader conversation and resource exchange. Friends interested in Chinese history, traditional culture, literature, and creative work are warmly invited to bring their own questions, ideas, or manuscripts.</p>
+                        <p class="note">This program is part of the 2027 Ottawa Chinese Cultural &amp; Arts Festival series, expanding the festival's cultural expression through literature, history, and public dialogue.</p>
+                        <p style="margin-top: 22px;">
+                            <a class="btn btn-orange btn-lg" href="2026HistoryKey.jsp">View Event Details</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="festival-section">
                 <span class="festival-kicker">Learn and Create</span>
                 <h2 class="festival-section-title">Eight Artist-Led Workshops</h2>
                 <p>Each workshop offers an approachable introduction to an artistic discipline, guided by experienced artists and educators. Activities are designed to encourage participation, cultural learning, and creative confidence.</p>
@@ -338,7 +363,7 @@
                         <thead><tr><th>Date</th><th>Workshop</th><th>Location</th></tr></thead>
                         <tbody>
                             <tr><td>November 8, 2026</td><td>Chinese Painting &amp; Visual Arts</td><td>76 Larkin Drive</td></tr>
-                            <tr><td>November 22, 2026</td><td>Traditional Paper-Cutting</td><td>To Be Confirmed</td></tr>
+                            <tr><td>November 22, 2026</td><td>Literature, History, and Public Dialogue: Expanding the Festival&#39;s Cultural Expression</td><td>76 Larkin Drive</td></tr>
                             <tr><td>December 6, 2026</td><td>Digital &amp; AI-Assisted Art</td><td>76 Larkin Drive</td></tr>
                             <tr><td>December 12, 2026</td><td>Poetry &amp; Creative Writing</td><td>To Be Confirmed</td></tr>
                             <tr><td>December 20, 2026</td><td>Traditional Handcrafts &amp; Creative Design</td><td>76 Larkin Drive</td></tr>

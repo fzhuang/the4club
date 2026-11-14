@@ -68,31 +68,24 @@
 	            </div>
 	        </div>
 
-            <div class="row" style="margin: 20px 0 10px 0;">              
-	            <div class="col-md-6 col-sm-6 col-xs-12">	                
-	                <h1><b>曲永仲老师重阳书法作品展</b></h1>
-	                <h2>重阳雅集 · 翰墨传情 · 公益拍卖</h2>
-	                <div class="text-muted" style="font-size: 20px; margin-top: 20px;">
-						<div class="text-muted" style="font-size: 18px;">
-						<br/>
-						时间: <b>2026年10月18日（星期日）下午3:00</b><br/>
-						地点: <b>76 Larkin Dr.</b><br/>
-						活动内容: <b>书法作品展、荣誉分享、现场挥毫、诗歌朗诵、琴筝雅乐、公益拍卖</b><br/><br/>
-						书法作品公益拍卖所得将捐赠渥太华中文学校（慈善组织）。<br/>
-						</div>
+            <div class="row" style="margin: 20px 0 10px 0;">
+	            <div class="col-md-6 col-sm-6 col-xs-12">
+	                <h1><b>从读书人到讲书人｜与枫落白衣一起，寻找历史的密钥</b></h1>
+	                <h2>《中国史话》创作感悟与读者对谈</h2>
+	                <div class="text-muted" style="font-size: 18px; line-height: 1.8; margin-top: 20px;">
+						时间：<b>2026年11月22日（周日）晚上6:00—8:30</b><br/>
+						地点：<b>76 Larkin Drive, Ottawa, ON</b><br/><br/>
+						历史研究者、历史主播枫落白衣将结合《中国史话》的创作经历，与读者分享如何从阅读走向表达，探讨选题、研究、写作、出版与传播，并展开现场对谈和资源交流。
 	                </div>
-	                <div class="text-muted" style="font-size: 18px;">
-					    <a class="btn btn-orange btn-lg" href="2026QuAuction_zh.jsp">更多信息</a> 
+	                <div class="text-muted" style="font-size: 18px; margin-top: 22px;">
+					    <a class="btn btn-orange btn-lg" href="2026HistoryKey_zh.jsp">更多信息</a>
 					</div>
-					<br/>    
-					<div class="text-muted" style="font-size: 20px;">
-                        暨祝贺曲永仲老师获得联合国艺术成就荣誉称号。共同主办：加拿大加华艺术协会、加中文化教育交流中心、渥太华中文学校、加拿大亚洲文化艺术协会、卡纳塔华裔老人支助中心、渥太华华人社区服务中心。
-                    </div>
+					<br/>
 	            </div>
-	            <div class="col-md-6 col-sm-6 col-xs-12">	
-	                <a href="2026QuAuction_zh.jsp">
-	                    <img style="max-width: 90%" src="2026quAuction/qu-auction-home.png" alt="曲永仲老师重阳书法作品展" />
-	                </a> 
+	            <div class="col-md-6 col-sm-6 col-xs-12">
+	                <a href="2026HistoryKey_zh.jsp">
+	                    <img style="max-width: 90%" src="2026HistoryKey/history-key-poster.png" alt="从读书人到讲书人：历史的密钥" />
+	                </a>
 	            </div>
 	        </div>
 	        

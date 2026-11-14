@@ -311,27 +311,24 @@
 
             <div class="row" style="margin: 20px 0 10px 0;">
                 <div class="col-md-6 col-sm-6 col-xs-12">
-                    <h1><b>Calligraphy Exhibition by Master Qu Yongzhong</b></h1>
-                    <h2>Chongyang Gathering &middot; Continuing the Legacy</h2>
-                    <div class="text-muted" style="font-size: 20px; margin-top: 20px;">
-                        <div class="text-muted" style="font-size: 18px;">
-                            <br/>
-                            Date: <b>Sunday, October 18, 2026 &middot; 3:00 PM</b><br/>
-                            Location: <b>76 Larkin Dr.</b><br/>
-                            Program: <b>Calligraphy exhibition, celebration and sharing, live calligraphy, poetry recital, traditional music, and charity auction</b><br/>
-                        </div>
+                    <h1><b>From Reader to Storyteller | Finding the Key to History with Fengluo Baiyi</b></h1>
+                    <h2>A Conversation on the Creation of <em>Stories of Chinese History</em></h2>
+                    <div class="text-muted" style="font-size: 18px; line-height: 1.8; margin-top: 20px;">
+                        Date: <b>Sunday, November 22, 2026 &middot; 6:00 PM–8:30 PM</b><br/>
+                        Location: <b>76 Larkin Drive, Ottawa, ON</b><br/><br/>
+                        Historian and history presenter Fengluo Baiyi shares his journey from reading to expression, exploring how to choose a subject, organize research, develop an independent voice, and bring a work from its first draft to publication.
                     </div>
-                    <div class="text-muted" style="font-size: 18px;">
-                        <a class="btn btn-orange btn-lg" href="2026QuAuction.jsp">More Information</a>
+                    <div class="text-muted" style="font-size: 18px; margin-top: 22px;">
+                        <a class="btn btn-orange btn-lg" href="2026HistoryKey.jsp">More Information</a>
                     </div>
                     <br/>
                     <div class="text-muted" style="font-size: 20px;">
-                        Proceeds from the charity auction of calligraphy works will be donated to Ottawa Chinese Language School, a registered charity.
+                        Join a reader conversation and resource exchange about historical research, writing, storytelling, and creative work in the age of AI.
                     </div>
                 </div>
                 <div class="col-md-6 col-sm-6 col-xs-12">
-                    <a href="2026QuAuction.jsp">
-                        <img style="max-width: 90%" src="2026quAuction/qu-auction-home-en.png" alt="Calligraphy Exhibition by Master Qu Yongzhong" />
+                    <a href="2026HistoryKey.jsp">
+                        <img style="max-width: 90%" src="2026HistoryKey/history-key-poster.png" alt="From Reader to Storyteller: The Key to History" />
                     </a>
                 </div>
             </div>
