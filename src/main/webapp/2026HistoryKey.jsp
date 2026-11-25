@@ -244,6 +244,34 @@
                 padding: 20px;
             }
         }
+        .history-related { margin-top: 30px; margin-bottom: 1px; }
+        .history-related-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+        .history-related-card { display: flex; align-items: center; gap: 20px; min-height: 140px; padding: 19px 15px; border: 1px solid #ccc; border-radius: 8px; background: #fff; color: #111; text-decoration: none !important; }
+        .history-related-card:hover, .history-related-card:focus { color: #111; border-color: #999; background: #fafafa; }
+        .history-related-card:focus-visible { outline: 2px solid var(--history-red); outline-offset: 3px; }
+        .history-related-copy { flex: 1; min-width: 0; }
+        .history-related-title { font-size: 16px; line-height: 1.5; overflow-wrap: anywhere; }
+        .history-related-detail { margin-top: 8px; color: #888; font-size: 14px; }
+        .history-related-card img { flex: 0 0 80px; width: 80px; max-height: 100px; object-fit: contain; }
+        @media (max-width: 767px) {
+            .history-related-grid { grid-template-columns: 1fr; }
+        }
+
+        .history-event-summary { padding: 36px 0 0; }
+        .history-event-agenda-title { margin: 28px 0 16px; font-size: 23px; color: var(--history-deep); }
+        .history-event-agenda { margin: 0; padding: 0; list-style: none; }
+        .history-event-agenda li { display: flex; gap: 20px; padding: 10px 0; border-bottom: 1px solid var(--history-line); }
+        .history-event-time { flex: 0 0 110px; font-weight: 600; }
+        @media (max-width: 480px) {
+            .history-event-agenda li { flex-direction: column; gap: 2px; }
+            .history-event-time { flex-basis: auto; }
+        }
+        .history-event-photos { padding-top: 30px; }
+        .history-event-photos .history-article { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+        .history-event-photos img { display: block; width: 100%; height: auto; margin: 0; border-radius: 5px; }
+        @media (max-width: 767px) {
+            .history-event-photos .history-article { grid-template-columns: 1fr; }
+        }
     </style>
 </head>
 
@@ -264,6 +292,71 @@
             </div>
         </div>
     </section>
+
+    <section class="page-section history-related">
+        <div class="container">
+            <div class="history-related-grid">
+                <a class="history-related-card" href="https://mp.weixin.qq.com/s/AJBonVgIzfrhTAzdgvimLA" target="_blank" rel="noopener noreferrer">
+                    <div class="history-related-copy">
+                        <div class="history-related-title">Jensen Huang's Departure and Return: History Unfolding Before Us — Fengluo Baiyi on History: I Question, Therefore I Think; I Think, Therefore I Am</div>
+                        <div class="history-related-detail">Read more (in Chinese)</div>
+                    </div>
+                    <img src="2026HistoryKey/history-key-poster.png" alt="" />
+                </a>
+                <a class="history-related-card" href="https://mp.weixin.qq.com/s/XK7c2hiHUZYextkJAg_fpw" target="_blank" rel="noopener noreferrer">
+                    <div class="history-related-copy">
+                        <div class="history-related-title">Arrive with Questions, Leave Inspired | Reflections on Fengluo Baiyi's History Talk</div>
+                        <div class="history-related-detail">Read more (in Chinese)</div>
+                    </div>
+                    <img src="2026HistoryKey/fengluobaiyi-speaker.png" alt="" />
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="history-event-photos">
+        <div class="container">
+            <div class="history-article">
+                <img src="2026HistoryKey/1.jpg" alt="Event group photo" width="1706" height="1280" loading="lazy" />
+                <img src="2026HistoryKey/2.jpg" alt="Speaker sharing at the event" width="2560" height="1920" loading="lazy" />
+            </div>
+        </div>
+    </section>
+
+    <section class="history-event-summary">
+        <div class="container">
+            <div class="history-article">
+                <h2 class="history-section-title">Fenghua Wendao Cultural Sharing · Everyone Has Something to Teach Us</h2>
+                <p><strong>Topic: </strong>From Reader to Storyteller — Creating Work People Love in the AI Era</p>
+                <p><strong>Guest Speaker: </strong>Fengluo Baiyi</p>
+                <h3 class="history-event-agenda-title">Event Schedule</h3>
+                <ul class="history-event-agenda">
+                    <li><span class="history-event-time">6:00&#8211;6:15</span><span>Guest check-in</span></li>
+                    <li><span class="history-event-time">6:15&#8211;6:30</span><span>Opening remarks, calligraphy, and cultural gifts</span></li>
+                    <li><span class="history-event-time">6:30&#8211;8:00</span><span>Featured talk and insights into the creative process</span></li>
+                    <li><span class="history-event-time">8:00&#8211;8:10</span><span>Book giveaways and lucky draw</span></li>
+                    <li><span class="history-event-time">8:10&#8211;8:30</span><span>Audience Q&amp;A and informal conversation</span></li>
+                </ul>
+
+                <section class="history-section history-reflection">
+                    <h2 class="history-section-title">Reflections on Fengluo Baiyi's History Talk</h2>
+                    <p>We were fortunate today to welcome Fengluo Baiyi for a fascinating 90-minute talk on Chinese history. It was a rich and rewarding experience!</p>
+
+                    <p>For the first time, I learned that the historical episode known as the "burning of books and burying of scholars" was not quite as we had always understood it. We heard the stories behind Wang Anshi, Sima Guang, and Cai Jing, and learned that many administrative positions in ancient Athens were filled by drawing lots.</p>
+
+                    <p>Even more thought-provoking were the discussions about what defines a "golden age," the roles of inevitability and chance in history, and the relationship between institutions and human nature.</p>
+
+                    <p>History is never simply black and white. Many problems people face today have parallels in thousands of years of history. History moves forward, and technology, economies, and institutions continue to change, yet human desires, interests, power, and strategic maneuvering seem to have changed remarkably little.</p>
+
+                    <p>One particularly compelling point was that today's two major powers, despite their different political systems, share many similarities in how power operates, interests compete, and human motivations shape events. Institutions matter, but ultimately people put them into practice. History contains both inevitability and chance; times change, yet human nature remains strikingly familiar.</p>
+
+                    <p>Thank you to Fengluo Baiyi for such an engaging talk! In just 90 minutes, we gained not only historical knowledge but, more importantly, a fresh perspective on history, institutions, and the world around us. We left with much to reflect on!</p>
+                </section>
+            </div>
+        </div>
+    </section>
+
 
     <main class="history-page">
         <div class="container">
