@@ -308,7 +308,8 @@
                     </div>
                     <div class="col-md-7">
                         <div class="event-callout">
-                            <p><i class="far fa-calendar-alt"></i><strong>Sunday, October 18, 2026</strong></p>
+                            <p><i class="far fa-calendar-alt"></i><strong>Sunday, Nov 8, 2026</strong></p>
+                            <p><i class="fas fa-map-marker-alt"></i>76 Larkin Drive, Ottawa, ON</p>
                         </div>
                         <p class="festival-lead" style="margin-top: 22px;">Ottawa calligraphy artist Master Yongzhong Qu presents an exhibition of original calligraphy works and a charity auction to support Ottawa Chinese Language School.</p>
                         <p>This cultural prelude combines artistic appreciation, live calligraphy, poetry recitation, traditional music, and community giving. It also celebrates Master Qu's United Nations Artistic Achievement honorary title.</p>
