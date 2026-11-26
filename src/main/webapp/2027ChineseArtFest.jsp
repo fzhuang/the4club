@@ -307,7 +307,10 @@
                         <img class="festival-poster" src="2027ChineseArtFest/qu-yongzhong-preview.png" alt="Calligraphy exhibition by Master Qu Yongzhong">
                     </div>
                     <div class="col-md-7">
-                        <p class="festival-lead">The festival begins with a special calligraphy exhibition and charity art sale featuring Master Qu Yongzhong.</p>
+                        <div class="event-callout">
+                            <p><i class="far fa-calendar-alt"></i><strong>Sunday, October 18, 2026</strong></p>
+                        </div>
+                        <p class="festival-lead" style="margin-top: 22px;">Ottawa calligraphy artist Master Yongzhong Qu presents an exhibition of original calligraphy works and a charity auction to support Ottawa Chinese Language School.</p>
                         <p>This cultural prelude combines artistic appreciation, live calligraphy, poetry recitation, traditional music, and community giving. It also celebrates Master Qu's United Nations Artistic Achievement honorary title.</p>
                         <p>Proceeds from the charity auction of calligraphy works will support Ottawa Chinese Language School, a registered charity.</p>
                     </div>
@@ -345,7 +348,7 @@
                 <p>Each workshop offers an approachable introduction to an artistic discipline, guided by experienced artists and educators. Activities are designed to encourage participation, cultural learning, and creative confidence.</p>
                 <div class="workshop-grid">
                     <article class="workshop-card"><span class="workshop-number">WORKSHOP 01</span><h3>Chinese Painting &amp; Visual Arts</h3><p>Explore brushwork, composition, colour, and the expressive language of Chinese painting.</p></article>
-                    <article class="workshop-card"><span class="workshop-number">WORKSHOP 02</span><h3>Traditional Paper-Cutting</h3><p>Discover folk symbols and transform paper into intricate designs through traditional cutting techniques.</p></article>
+                    <article class="workshop-card"><span class="workshop-number">WORKSHOP 02</span><h3>Literature, History &amp; Dialogue</h3><p>Explore literature, historical storytelling, and public dialogue as ways to share ideas and broaden the festival's cultural expression.</p></article>
                     <article class="workshop-card"><span class="workshop-number">WORKSHOP 03</span><h3>Digital &amp; AI-Assisted Art</h3><p>Experiment with digital tools and responsible AI-assisted methods as new partners in artistic creation.</p></article>
                     <article class="workshop-card"><span class="workshop-number">WORKSHOP 04</span><h3>Poetry &amp; Creative Writing</h3><p>Develop imagery, voice, and storytelling through Chinese and cross-cultural literary traditions.</p></article>
                     <article class="workshop-card"><span class="workshop-number">WORKSHOP 05</span><h3>Traditional Handcrafts &amp; Creative Design</h3><p>Learn how familiar materials and heritage techniques can inspire contemporary design.</p></article>
