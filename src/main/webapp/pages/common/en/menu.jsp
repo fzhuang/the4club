@@ -30,6 +30,7 @@
 									<a href="2027ChineseArtFest.jsp"><i class="far fa-calendar-check" style="margin: 0 10px 0 3px; color: #ff0000;"></i>2027 Ottawa Chinese Cultural &amp; Arts Festival</a>
 								</li>
 								<h3 class="sub-menu-list-title">2026 Activities</h3>
+<li class="menu-item menu-item-type-post_type menu-item-object-page fusion-dropdown-submenu"><a href="2026-youngFestival.jsp"><i class="far fa-calendar-check" style="margin: 0 10px 0 3px; color: #ff0000;"></i>The 3rd Chinese Culture &amp; Arts Youth Festival</a></li>
 								<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2021 fusion-dropdown-submenu">
 									<a href="2026HistoryKey.jsp"><i class="far fa-calendar-check" style="margin: 0 10px 0 3px; color: #ff0000;"></i>From Reader to Storyteller: The Key to History</a>
 								</li>

@@ -311,24 +311,22 @@
 
             <div class="row" style="margin: 20px 0 10px 0;">
                 <div class="col-md-6 col-sm-6 col-xs-12">
-                    <h1><b>From Reader to Storyteller | Finding the Key to History with Fengluo Baiyi</b></h1>
-                    <h2>A Conversation on the Creation of <em>Stories of Chinese History</em></h2>
+                    <h1><b><a href="2026-youngFestival.jsp">The 3rd Chinese Culture &amp; Arts Youth Festival</a></b></h1>
+                    <h2>Celebrate Chinese Culture, Inspire Youth Dreams!</h2>
                     <div class="text-muted" style="font-size: 18px; line-height: 1.8; margin-top: 20px;">
-                        Date: <b>Sunday, November 22, 2026 &middot; 6:00 PM–8:30 PM</b><br/>
-                        Location: <b>76 Larkin Drive, Ottawa, ON</b><br/><br/>
-                        Historian and history presenter Fengluo Baiyi shares his journey from reading to expression, exploring how to choose a subject, organize research, develop an independent voice, and bring a work from its first draft to publication.
+                        Date &amp; Time: <b>Saturday, December 5, 2026 &middot; 10:00 AM–4:00 PM</b><br/>
+                        Venue: <b>Notre Dame High School</b><br/>
+                        710 Broadview Ave, Ottawa, ON K2A 2M2<br/><br/>
+                        Join us for Chinese cultural displays, performances in the auditorium, and a Chinese-language (bilingual) film premiere. Celebrate the richness of Chinese culture and the creativity of our youth!
                     </div>
                     <div class="text-muted" style="font-size: 18px; margin-top: 22px;">
-                        <a class="btn btn-orange btn-lg" href="2026HistoryKey.jsp">More Information</a>
+                        <a class="btn btn-orange btn-lg" href="2026-youngFestival.jsp">More Information</a>
                     </div>
                     <br/>
-                    <div class="text-muted" style="font-size: 20px;">
-                        Join a reader conversation and resource exchange about historical research, writing, storytelling, and creative work in the age of AI.
-                    </div>
                 </div>
                 <div class="col-md-6 col-sm-6 col-xs-12">
-                    <a href="2026HistoryKey.jsp">
-                        <img style="max-width: 90%" src="2026HistoryKey/history-key-poster.png" alt="From Reader to Storyteller: The Key to History" />
+                    <a href="2026-youngFestival.jsp">
+                        <img class="img-responsive" style="max-width: 90%; height: auto;" src="2026young/youth-chinese-culture-arts-festival-en.jpg" alt="The 3rd Chinese Culture &amp; Arts Youth Festival poster" />
                     </a>
                 </div>
             </div>

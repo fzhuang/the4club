@@ -30,6 +30,7 @@
 									<a href="2027ChineseArtFest_zh.jsp"><i class="far fa-calendar-check" style="margin: 0 10px 0 3px; color: #ff0000;"></i>2027渥太华中华文化艺术节</a>
 								</li>
 								<h3 class="sub-menu-list-title">2026年活动</h3>
+<li class="menu-item menu-item-type-post_type menu-item-object-page fusion-dropdown-submenu"><a href="2026-youngFestival_zh.jsp"><i class="far fa-calendar-check" style="margin: 0 10px 0 3px; color: #ff0000;"></i>第三届青少年中华文化艺术节</a></li>
 								<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2021 fusion-dropdown-submenu">
 									<a href="2026HistoryKey_zh.jsp"><i class="far fa-calendar-check" style="margin: 0 10px 0 3px; color: #ff0000;"></i>从读书人到讲书人：历史的密钥</a>
 								</li>

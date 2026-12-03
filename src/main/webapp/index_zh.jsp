@@ -69,25 +69,26 @@
 	        </div>
 
             <div class="row" style="margin: 20px 0 10px 0;">
-	            <div class="col-md-6 col-sm-6 col-xs-12">
-	                <h1><b>从读书人到讲书人｜与枫落白衣一起，寻找历史的密钥</b></h1>
-	                <h2>《中国史话》创作感悟与读者对谈</h2>
-	                <div class="text-muted" style="font-size: 18px; line-height: 1.8; margin-top: 20px;">
-						时间：<b>2026年11月22日（周日）晚上6:00—8:30</b><br/>
-						地点：<b>76 Larkin Drive, Ottawa, ON</b><br/><br/>
-						历史研究者、历史主播枫落白衣将结合《中国史话》的创作经历，与读者分享如何从阅读走向表达，探讨选题、研究、写作、出版与传播，并展开现场对谈和资源交流。
-	                </div>
-	                <div class="text-muted" style="font-size: 18px; margin-top: 22px;">
-					    <a class="btn btn-orange btn-lg" href="2026HistoryKey_zh.jsp">更多信息</a>
-					</div>
-					<br/>
-	            </div>
-	            <div class="col-md-6 col-sm-6 col-xs-12">
-	                <a href="2026HistoryKey_zh.jsp">
-	                    <img style="max-width: 90%" src="2026HistoryKey/history-key-poster.png" alt="从读书人到讲书人：历史的密钥" />
-	                </a>
-	            </div>
-	        </div>
+                <div class="col-md-6 col-sm-6 col-xs-12">
+                    <h1><b><a href="2026-youngFestival_zh.jsp">第三届青少年中华文化艺术节</a></b></h1>
+                    <h2>传承中华文化 · 绽放青春风采 · 共谱多元华章</h2>
+                    <div class="text-muted" style="font-size: 18px; line-height: 1.8; margin-top: 20px;">
+                        活动时间：<b>2026年12月5日（星期六）10:00–16:00</b><br/>
+                        活动地点：<b>首都中文学校</b><br/>
+                        710 Broadview Ave, Ottawa, ON K2A 2M2<br/><br/>
+                        中华文化展示、礼堂文艺演出及华语（双语）电影首映，邀您一起感受中华文化的魅力，绽放青春梦想！
+                    </div>
+                    <div class="text-muted" style="font-size: 18px; margin-top: 22px;">
+                        <a class="btn btn-orange btn-lg" href="2026-youngFestival_zh.jsp">了解更多</a>
+                    </div>
+                    <br/>
+                </div>
+                <div class="col-md-6 col-sm-6 col-xs-12">
+                    <a href="2026-youngFestival_zh.jsp">
+                        <img class="img-responsive" style="max-width: 90%; height: auto;" src="2026young/youth-chinese-culture-arts-festival.jpg" alt="第三届青少年中华文化艺术节海报" />
+                    </a>
+                </div>
+            </div>
 	        
          </div>
     </section>

@@ -162,6 +162,7 @@
 
             <h2 class="activities-section-title">2026年活动</h2>
             <ul class="activities-list">
+                <li class="activities-item"><a href="2026-youngFestival_zh.jsp"><i class="far fa-calendar-check"></i><span>第三届青少年中华文化艺术节<span class="activities-tag">2026年12月5日</span></span></a></li>
                 <li class="activities-item"><a href="2026HistoryKey_zh.jsp"><i class="far fa-calendar-check"></i><span>从读书人到讲书人：历史的密钥<span class="activities-tag">文化分享</span></span></a></li>
                 <li class="activities-item"><a href="2026QuAuction_zh.jsp"><i class="far fa-calendar-check"></i><span>曲永仲老师展览及拍卖会<span class="activities-tag">艺术拍卖</span></span></a></li>
                 <li class="activities-item"><a href="2026AIEngineerCamp_zh.jsp"><i class="far fa-calendar-check"></i><span>中加青少年AI未来工程师研学活动·7天沉浸式挑战<span class="activities-tag">研学营</span></span></a></li>

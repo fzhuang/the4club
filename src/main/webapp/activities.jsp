@@ -157,6 +157,7 @@
 
             <h2 class="activities-section-title">2026 Activities</h2>
             <ul class="activities-list">
+                <li class="activities-item"><a href="2026-youngFestival.jsp"><i class="far fa-calendar-check"></i><span>The 3rd Chinese Culture &amp; Arts Youth Festival<span class="activities-tag">December 5, 2026</span></span></a></li>
                 <li class="activities-item"><a href="2027ChineseArtFest.jsp"><i class="far fa-calendar-check"></i><span>2027 Ottawa Chinese Cultural &amp; Arts Festival<span class="activities-tag">Cultural Arts Festival</span></span></a></li>
                 <li class="activities-item"><a href="2026HistoryKey.jsp"><i class="far fa-calendar-check"></i><span>From Reader to Storyteller: The Key to History<span class="activities-tag">Cultural Talk</span></span></a></li>
                 <li class="activities-item"><a href="2026QuAuction.jsp"><i class="far fa-calendar-check"></i><span>Calligraphy Exhibition by Master Qu Yongzhong<span class="activities-tag">Charity Auction</span></span></a></li>
